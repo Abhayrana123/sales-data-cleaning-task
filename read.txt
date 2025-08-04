@@ -1,0 +1,19 @@
+# Task 1 - Sales Data Cleaning
+
+## Dataset Used
+Sample Sales Data - [Kaggle Link](https://www.kaggle.com/datasets/kyanyoga/sample-sales-data)
+
+## What I Did
+- Removed duplicate rows
+- Handled missing values using forward-fill method
+- Standardized country and gender text formats
+- Converted all date columns to `datetime`
+- Renamed columns to lowercase and replaced spaces with underscores
+- Ensured numeric columns had proper data types
+
+## Output
+Cleaned data saved as `cleaned_sales_data.csv`
+
+## Tools Used
+- Python 3
+- Pandas
